@@ -1,0 +1,141 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #263445;
+}
+h1 {
+    color: darkblue;
+    font-size: xx-large;
+}
+p {
+    color: #444444;
+}
+
+
+@media (max-width:768px) {
+    .destination-list {
+        flex-direction: column;
+    }
+header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+nav {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+}
+
+header {
+    background-color: skyblue;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; 
+}
+.brand {
+    display: flex;
+    flex-direction: column;
+}
+.brand p {margin: 0;}
+nav {
+    background-color: #cce0f5;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+nav a {
+    text-decoration: none;
+}
+
+
+
+
+main {
+    padding: 20px;
+}
+.hero {
+    background-color: rgba(115, 255, 234, 0.924);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+.destination-list {
+    display: flex;
+    gap: 20px;
+}
+.destination {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    flex: 1;
+}
+.destination-list a {
+    background-color: rgb(255, 240, 182);
+    color: darkblue;
+    padding: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+.destination img {
+    width: 100%;
+    height: 65%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.special-offer {
+    background-color: #cce0f5;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    margin-top: 15px;
+}
+.special-offer ul {
+    text-align: left;
+    display: inline-block;
+    line-height: 2;
+}
+.special-offer a {
+    color: yellow;
+    background-color: rgb(222, 113, 255);
+    padding: 10px;
+    border-radius: 20px;
+    display: block;
+    width: fit-content;
+    margin:10px auto 0;
+}
+.destination {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destination:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+footer {
+    color: #cce0f5;
+    text-align: center;
+}
+footer h3 {
+    color: blue;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
