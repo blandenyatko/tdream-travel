@@ -107,7 +107,7 @@ if ($isLoggedIn) {
         <h3>Kontakt</h3>
         <p>Masz pytania? Skontaktuj się z nami!</p>
         <p>Email: blandenyatko54@gmai.com</p>
-        <p>Telefon: </p>
+        <p>Telefon: +48 575450198</p>
         <p>&copy; 2026 TDream Travel. Wszystkie prawa zastrzeżone.</p>
     </footer>
 
